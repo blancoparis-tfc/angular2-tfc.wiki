@@ -1,0 +1,1 @@
+Vamos a diseñar un componente modal, en angular 2, que se apolle en bootstrap para pintar las ventanas modales.
