@@ -12,6 +12,7 @@ Ahora miramos la versión de nodejs,
 
 # Inatalar la version de git
 Pasos a seguir
+
  `sudo add-apt-repository ppa:git-core/ppa`
 
  `sudo apt-get update`
