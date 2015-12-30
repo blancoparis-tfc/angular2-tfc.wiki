@@ -168,4 +168,23 @@ export class EjemploSimpleComponent{
 }
 ```
 Ahora vemos como vamos a invocar la ventana modal.
+```javascript
+import 
+{
+DbpDialogo, 
+DbpDialogoBaseConf,
+DbpDialogoRef
+} 
+from '../../../core/modal/dialogo';
+...
+constructor(private elemento:ElementRef,private dialogo:DbpDialogo){
+}
 
+  abrirComponenteSimple(){
+    this.dialogo.abrir(EjemploSimpleComponent,this.elemento,
+        new DbpDialogoBaseConf('Ejemplo para'))
+        .then(dialogoRef=>{
+          return dialogoRef;
+         });
+  }
+```
