@@ -14,6 +14,11 @@ DbpDialogoRef
 from '../../../core/modal/dialogo';
 ```
 Hemos creado 3 tipos de ventanas modales:
-* **Alert**:
-* **Confirmar**:
-* **Componente**:
+
+* **Alert**: Nos muesta un mensaje, al usuario.
+* **Confirmar**: Nos muestra una ventana modal de confirmar.
+* **Componente**: Nos pinta en la ventana modal, un componente de angular.
+
+> Estas operaciones, se encuentran en la clase (DbpDialogo), sera nuestra api.
+
+## Alert:
