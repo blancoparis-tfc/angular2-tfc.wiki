@@ -127,3 +127,7 @@ constructor(private elemento:ElementRef,private dialogo:DbpDialogo){
 
 ```
 > La promesa cuandoOk, se ejecutara su clausura, cuando pulsemos el boton ok. La promea cuandoCancelar, se ejecutara su clausura cuando pulsemos el boton cancelar.
+## Componente
+En este ventana modal podemos inyectar un componente de angular 2. (Admite la posibilidad, de poder injectarle cosas al contexto del componente y nos podemos recuperar el componente al cerrar la ventana). Este tipo de ventana modal nos permite personalizala como nos de la gana.
+
+Para la configuración de la ventana modal, usaremos el objeto (**_DbpDialogoBaseConf_**).
