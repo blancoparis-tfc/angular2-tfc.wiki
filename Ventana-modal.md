@@ -219,3 +219,30 @@ export class ParamId{
 }
 ```
 Ahora vemos como vamos a invocar la ventana modal.
+
+```javascript
+import 
+{
+DbpDialogo, 
+DbpDialogoBaseConf,
+DbpDialogoRef
+} 
+from '../../../core/modal/dialogo';
+...
+constructor(private elemento:ElementRef,private dialogo:DbpDialogo){
+}
+
+abrirComponenteComplejo(){
+     var id=[provide(ParamId, {useValue:new ParamId(2)})];
+    this.dialogo.abrir(EjemploFormComponent,this.elemento
+      ,new DbpDialogoBaseConf('Ejemplo para'),id)
+      .then(dialogoRef=>{
+           console.info('Componente de dentro',dialogoRef.componenteDentro);
+           dialogoRef.cuandoCerramos.then((_)=>{
+                   console.info('Se cerro el componente'
+                    ,dialogoRef.componenteDentro.instance.dato);
+           });
+      return dialogoRef;
+    });  
+}
+```
