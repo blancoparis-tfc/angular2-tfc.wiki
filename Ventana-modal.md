@@ -22,3 +22,12 @@ Hemos creado 3 tipos de ventanas modales:
 > Estas operaciones, se encuentran en la clase (_**DbpDialogo**_), sera nuestra api.
 
 ## Alert:
+
+Esta ventana modal, nos mostrara un mensaje.
+
+La configuración de la ventana modal, usaremos el objeto (DbpDialogoAlertConf), que contiene los siguientes atributos:
+
+* **titulo:**  Es el titulo que vamos a poner en la ventana modal.
+* **mensaje:**  Es el mensaje que vamos a mostrar.
+
+
