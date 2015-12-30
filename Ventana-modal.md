@@ -17,7 +17,7 @@ Hemos creado 3 tipos de ventanas modales:
 
 * **[Alert](https://github.com/blancoparis-tfc/angular2-tfc/wiki/Ventana-modal#alert)**: Nos muesta un mensaje, al usuario.
 * **[Confirmar](https://github.com/blancoparis-tfc/angular2-tfc/wiki/Ventana-modal#confirmar)**: Nos muestra una ventana modal de confirmar.
-* **Componente**: Nos pinta en la ventana modal, un componente de angular.
+* **[Componente](https://github.com/blancoparis-tfc/angular2-tfc/wiki/Ventana-modal#componente)**: Nos pinta en la ventana modal, un componente de angular.
 
 > Estas operaciones, se encuentran en la clase (_**DbpDialogo**_), sera nuestra api.
 
