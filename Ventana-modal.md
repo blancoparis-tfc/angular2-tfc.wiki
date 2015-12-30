@@ -203,6 +203,19 @@ Lo primero es crear el componente
 `
 })
 export class EjemploFormComponent{
+  public dato:String;
+  constructor(id:ParamId,private dbpDialogoRef:DbpDialogoRef){
+     this.dato=id.id;
+  }
+  
+  ok(){
+    this.dbpDialogoRef.cerrar();
+  }
+
+}
+
+export class ParamId{
+  constructor(public id:Number){}
 }
 ```
 Ahora vemos como vamos a invocar la ventana modal.
