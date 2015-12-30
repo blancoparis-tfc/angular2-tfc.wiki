@@ -15,7 +15,7 @@ from '../../../core/modal/dialogo';
 ```
 Hemos creado 3 tipos de ventanas modales:
 
-* **Alert**: Nos muesta un mensaje, al usuario.
+* **[Alert](https://github.com/blancoparis-tfc/angular2-tfc/wiki/Ventana-modal#Alert)**: Nos muesta un mensaje, al usuario.
 * **Confirmar**: Nos muestra una ventana modal de confirmar.
 * **Componente**: Nos pinta en la ventana modal, un componente de angular.
 
