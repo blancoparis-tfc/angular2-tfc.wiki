@@ -33,7 +33,8 @@ La configuración de la ventana modal, usaremos el objeto (DbpDialogoAlertConf),
 Para crear una ventana modal de tipo alert, llamaremos a la siguiente funcion en la clase DbpDialogoAlertConf
 
 ```javascript
-  public alert(elemento:ElementRef,dialogoConf:DbpDialogoAlertConf):Promise<DbpDialogoRef>
+  public alert(elemento:ElementRef,dialogoConf:DbpDialogoAlertConf)
+    :Promise<DbpDialogoRef>
 ```
 
 **Parametros**
