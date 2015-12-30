@@ -246,3 +246,4 @@ abrirComponenteComplejo(){
     });  
 }
 ```
+> Le pasamos al controlador el parametro Id, para lo cual usuaremos un provide, y cuando cerramos si accedemos ialogoRef.componenteDentro.instance (es el componente que hemos abierto dentro de la ventana modal). Y si accedemos al atributo dato (Como la salida del formulario).
