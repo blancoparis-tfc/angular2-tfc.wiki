@@ -73,3 +73,11 @@ constructor(private elemento:ElementRef,private dialogo:DbpDialogo){
 
 ## Confirmar
 
+Nos mostrara un mensaje, y nos permite realizar la operación de confirmar o cancelar.
+
+Para la configuración de la ventana modal, usaremos el objeto (**_DbpDialogoConfirmarConf_**), que contiene los siguientes atributos:
+
+* **titulo:**  Es el titulo que vamos a poner en la ventana modal.
+* **mensaje:**  Es el mensaje que vamos a mostrar.
+* **botonOk:**  El texto que pondremos en el boton ok, por defecto pondra el texto 'Ok'
+* **botonCancelar:** El texto que pondremos en el boton de cancelar, por defecto pondra el texto 'Cancelar'
