@@ -19,6 +19,6 @@ Hemos creado 3 tipos de ventanas modales:
 * **Confirmar**: Nos muestra una ventana modal de confirmar.
 * **Componente**: Nos pinta en la ventana modal, un componente de angular.
 
-> Estas operaciones, se encuentran en la clase (DbpDialogo), sera nuestra api.
+> Estas operaciones, se encuentran en la clase (_**DbpDialogo**_), sera nuestra api.
 
 ## Alert:
