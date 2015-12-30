@@ -188,3 +188,21 @@ constructor(private elemento:ElementRef,private dialogo:DbpDialogo){
          });
   }
 ```
+### Componente entrada/salida
+
+Lo primero es crear el componente
+```javascript
+@Component({
+  selector:'ejemplo-form',
+  template:`
+    Ejemplo de componente complejo
+<input [(ngModel)]="dato">
+<button type="button" class="btn btn-primary" (click)="ok()">
+  Ok
+</button>
+`
+})
+export class EjemploFormComponent{
+}
+```
+Ahora vemos como vamos a invocar la ventana modal.
