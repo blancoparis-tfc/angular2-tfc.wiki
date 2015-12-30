@@ -69,3 +69,4 @@ constructor(private elemento:ElementRef,private dialogo:DbpDialogo){
     });
   }
 ```
+> El método nos devuelve una promesa que se ejecutara cuando se ha creado, ademas en este ejemplo nos vamos a enganchar, a la promesa de cierra, para que se ejecute un código cuando se cierra.
