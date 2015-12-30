@@ -109,6 +109,20 @@ constructor(private elemento:ElementRef,private dialogo:DbpDialogo){
 }
 
   abrirConfirmar(){
+        this.dialogo.confirmar(this.elemento
+        ,new DbpDialogoConfirmarConf(
+                  'Mensaje de confirmar'
+                 ,'Ejemplo de confirmar'))
+           .then(dialogoComponent=>{
+                 dialogoComponent.instance.cuandoOk
+                    .then((_)=>{
+                      console.info(' despues Ok 234');
+                     });
+                 dialogoComponent.instance.cuandoCancelar
+                    .then((_)=>{
+                       console.info(' despues cancelar 234');
+                     });
+    });
   } 
 
 ```
