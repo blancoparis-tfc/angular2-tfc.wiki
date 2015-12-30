@@ -30,7 +30,7 @@ La configuración de la ventana modal, usaremos el objeto (DbpDialogoAlertConf),
 * **titulo:**  Es el titulo que vamos a poner en la ventana modal.
 * **mensaje:**  Es el mensaje que vamos a mostrar.
 
-Para crear una ventana modal de tipo alert, llamaremos a la siguiente funcion en la clase DbpDialogoAlertConf
+Para crear una ventana modal de tipo alert, llamaremos a la siguiente funcion en la clase _**DbpDialogo**_
 
 ```javascript
   public alert(elemento:ElementRef,dialogoConf:DbpDialogoAlertConf)
@@ -82,7 +82,7 @@ Para la configuración de la ventana modal, usaremos el objeto (**_DbpDialogoCon
 * **botonOk:**  El texto que pondremos en el boton ok, por defecto pondra el texto 'Ok'
 * **botonCancelar:** El texto que pondremos en el boton de cancelar, por defecto pondra el texto 'Cancelar'
 
-Para crear una ventana modal de tipo confirmar, llamaremos a la siguiente función en la clase _DbpDialogoAlertConf_
+Para crear una ventana modal de tipo confirmar, llamaremos a la siguiente función en la clase _DbpDialogo_
 
 ```javascript
   public confirmar(elemento:ElementRef,dialogoConf:DbpDialogoConfirmarConf)
@@ -133,3 +133,7 @@ constructor(private elemento:ElementRef,private dialogo:DbpDialogo){
 En este ventana modal podemos inyectar un componente de angular 2. (Admite la posibilidad, de poder injectarle cosas al contexto del componente y nos podemos recuperar el componente al cerrar la ventana). Este tipo de ventana modal nos permite personalizala como nos de la gana.
 
 Para la configuración de la ventana modal, usaremos el objeto (**_DbpDialogoBaseConf_**).
+
+* **titulo:**  Es el titulo que vamos a poner en la ventana modal.
+
+Para crear una ventana modal de componente, llamaremos a la siguient funcion en la clase **_DbpDialogo_**
