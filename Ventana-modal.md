@@ -13,3 +13,7 @@ DbpDialogoRef
 } 
 from '../../../core/modal/dialogo';
 ```
+Hemos creado 3 tipos de ventanas modales:
+* **Alert**:
+* **Confirmar**:
+* **Componente**:
