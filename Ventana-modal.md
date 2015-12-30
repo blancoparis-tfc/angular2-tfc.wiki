@@ -42,3 +42,30 @@ Para crear una ventana modal de tipo alert, llamaremos a la siguiente funcion en
 * **_dialogoConf:DbpDialogoAlertConf_**: Le pasamos la configuración, para los alert.
 
 A continuación vamos a ver ejemplo de uso, en el cual se pintara una ventana modal, con el titulo '_ejemplo alert_' y el texto '_Esto es un ejemplo de ventana modal_'.
+
+```javascript
+import 
+{
+DbpDialogo, 
+DbpDialogoAlertConf,
+DbpDialogoRef
+} 
+from '../../../core/modal/dialogo';
+...
+constructor(private elemento:ElementRef,private dialogo:DbpDialogo){
+}
+
+  abrirAlert(){
+    this.dialogo.alert(this.elemento,
+       new DbpDialogoAlertConf(
+               'Esto es un ejemplo de ventana modal',
+               'ejemplo alert'))
+       .then(dialogoRef=>{
+            dialogoRef.cuandoCerramos
+              .then((_)=>{
+                   console.info('Se ha cerrado el alert')
+              });
+      return dialogoRef;
+    });
+  }
+```
