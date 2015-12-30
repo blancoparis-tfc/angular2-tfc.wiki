@@ -81,3 +81,15 @@ Para la configuración de la ventana modal, usaremos el objeto (**_DbpDialogoCon
 * **mensaje:**  Es el mensaje que vamos a mostrar.
 * **botonOk:**  El texto que pondremos en el boton ok, por defecto pondra el texto 'Ok'
 * **botonCancelar:** El texto que pondremos en el boton de cancelar, por defecto pondra el texto 'Cancelar'
+
+Para crear una ventana modal de tipo confirmar, llamaremos a la siguiente función en la clase _DbpDialogoAlertConf_
+
+```javascript
+  public confirmar(elemento:ElementRef,dialogoConf:DbpDialogoConfirmarConf)
+:Promise<ComponentRef>{
+
+```
+
+**Parámetros**
+* **_elemento:ElementRef_**: Le pasamos el componente que va invocar la ventana modal. (Se puede injectar en el constructor del componente).
+* **_dialogoConf:DbpDialogoConfirmarConf_**: Le pasamos la configuración, para la confirmación.
