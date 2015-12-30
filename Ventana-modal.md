@@ -144,3 +144,28 @@ Para crear una ventana modal de componente, llamaremos a la siguient funcion en 
 :Promise<DbpDialogoRef>{
 }
 ```
+**Parámetros**
+* **_tipo:Type_**: Es la clase que representa el componente que vamos a inyectar.
+* **_elemento:ElementRef_**: Le pasamos el componente que va invocar la ventana modal. (Se puede injectar en el constructor del componente).
+* **_dialogoConf:DbpDialogoBaseConf_**: Le pasamos la configuración, para la confirmación.
+* **_providers: Array<Type | Provider | any[]> = []_**: Aqui le pasaremos los objetos que vamos a injectar al sistema.
+
+> Ojo: El componente se puede injectar la referencia a la ventana modal con la que estamos trabajando _**DbpDialogoRef**_
+
+A continuación vamos a ver diferentes ejemplos o casuisticas 
+* Crear un componente simple.
+* Crear un componente, al que le pasamos un dato de entrada y recuperar una salida.
+
+### Componente simple
+
+Lo primero que vamos a hacer es crear el componente en cuestión
+```javascript
+@Component({
+  selector:'ejemplo-simple',
+  template:'Ejemplo de componente simple'
+})
+export class EjemploSimpleComponent{
+}
+```
+Ahora vemos como vamos a invocar la ventana modal.
+
