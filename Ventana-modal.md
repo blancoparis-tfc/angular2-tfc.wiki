@@ -137,3 +137,10 @@ Para la configuración de la ventana modal, usaremos el objeto (**_DbpDialogoBas
 * **titulo:**  Es el titulo que vamos a poner en la ventana modal.
 
 Para crear una ventana modal de componente, llamaremos a la siguient funcion en la clase **_DbpDialogo_**
+
+```javascript
+  public abrir(tipo:Type,elemento:ElementRef,dialogoConf:DbpDialogoBaseConf
+,providers: Array<Type | Provider | any[]> = [])
+:Promise<DbpDialogoRef>{
+}
+```
