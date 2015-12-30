@@ -16,7 +16,7 @@ from '../../../core/modal/dialogo';
 Hemos creado 3 tipos de ventanas modales:
 
 * **[Alert](https://github.com/blancoparis-tfc/angular2-tfc/wiki/Ventana-modal#alert)**: Nos muesta un mensaje, al usuario.
-* **Confirmar**: Nos muestra una ventana modal de confirmar.
+* **[Confirmar](https://github.com/blancoparis-tfc/angular2-tfc/wiki/Ventana-modal#confirmar)**: Nos muestra una ventana modal de confirmar.
 * **Componente**: Nos pinta en la ventana modal, un componente de angular.
 
 > Estas operaciones, se encuentran en la clase (_**DbpDialogo**_), sera nuestra api.
@@ -126,3 +126,4 @@ constructor(private elemento:ElementRef,private dialogo:DbpDialogo){
   } 
 
 ```
+> La promesa cuandoOk, se ejecutara su clausura, cuando pulsemos el boton ok. La promea cuandoCancelar, se ejecutara su clausura cuando pulsemos el boton cancelar.
