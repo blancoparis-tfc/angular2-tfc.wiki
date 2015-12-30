@@ -93,3 +93,22 @@ Para crear una ventana modal de tipo confirmar, llamaremos a la siguiente funci�
 **Parámetros**
 * **_elemento:ElementRef_**: Le pasamos el componente que va invocar la ventana modal. (Se puede injectar en el constructor del componente).
 * **_dialogoConf:DbpDialogoConfirmarConf_**: Le pasamos la configuración, para la confirmación.
+
+A continuación vamos a ver un ejemplo de uso, en la cual se pintara una ventana modal, para confirmar una operación, y tendremos dos promesas asociadas a la operación, para saber cuando le damos a ok o a cancelar:
+
+```javascript
+import 
+{
+DbpDialogo, 
+DbpDialogoConfirmarConf,
+DbpDialogoRef
+} 
+from '../../../core/modal/dialogo';
+...
+constructor(private elemento:ElementRef,private dialogo:DbpDialogo){
+}
+
+  abrirConfirmar(){
+  } 
+
+```
