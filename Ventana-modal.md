@@ -259,5 +259,8 @@ Para poder canalizar esto tenemos los diferentes tipos de clases:
 *  _**DbpDialogo**_: Esta es la clase que funcionara como un api, con la que vamos a interactuar, desde fuera.
 *  _**DbpDialogoRef**_: Esta es la clase que va a mantener el estado, las operaciones y los componentes relacionados con la ventana modal. (Esta abstración nos permite centralizar en un solo objeto comun, los diferentes tipos de componentes y el estado que solo tenga que ver con la ventana modal). Tambien tendremos dos promesas, una de ellas se lanzara cuando se ha cargado la ventana modal, y la otra se lanzara cuando se ha cerrado la ventana modal. A estas dos promesas podemos siempre podemos lanzara operaciones. Este objeto siempre lo podremos injectar en el componente de dentro de la ventana modal y de esa manera sabremos si esta en una ventana modal o no.
 
-En el siguiente diagrama podemos ver como esta compuesto el objeto **DbpDialogoRef **
+En el siguiente diagrama podemos ver como esta compuesto el objeto **DbpDialogoRef**
+
 ![analisis](https://raw.githubusercontent.com/blancoparis-tfc/angular2-tfc/master/blob/img/Diagrama%20de%20las%20ventanas%20modales.jpg)
+
+Lo importante es explicar como funciona el ciclo de vida de una ventana modal:
