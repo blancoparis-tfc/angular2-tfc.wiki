@@ -264,3 +264,12 @@ En el siguiente diagrama podemos ver como esta compuesto el objeto **DbpDialogoR
 ![analisis](https://raw.githubusercontent.com/blancoparis-tfc/angular2-tfc/master/blob/img/Diagrama%20de%20las%20ventanas%20modales.jpg)
 
 Lo importante es explicar como funciona el ciclo de vida de una ventana modal:
+
+Vamos a ver los pasos que seguimos para crear una ventana modal:
+
+1. Ejecutamos el componente encargado, de bloquear toda la pantalla (_**BlockDialogoComponent**_).
+2. Creamos el compoente de ventna modal, que corresponda segun el tipo de ventana.
+3. Le pasamos el fichero de configuración, y el fichero de referencia. (Esto queda pendiente de pasarselo como  contexto.
+4. Vinculamos el cierre de la ventanamodal al de  quitar el bloqueo de pantalla.
+5. Vinculamos el componente,, y lanzamos las promesa que se ha creado la ventana modal.
+
