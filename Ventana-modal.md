@@ -247,3 +247,15 @@ abrirComponenteComplejo(){
 }
 ```
 > Le pasamos al controlador el parametro Id, para lo cual usuaremos un provide, y cuando cerramos si accedemos ialogoRef.componenteDentro.instance (es el componente que hemos abierto dentro de la ventana modal). Y si accedemos al atributo dato (Como la salida del formulario).
+
+# Como hemos creado las ventanas modales
+
+Para poder trabajar en angular 2, hemos creado un funcionalidad horizontal, para poder trabajar con las ventanas modales. Por cada tipo de ventana modal hemos creado:
+* Un componente: Que es el que representara la ventana modal.
+* Una plantilla: Se ha creado una plantilla por cada ventana modal dialogo.<tipo>.html
+* Un fichero de configuración: Por cada tipo tenemos un fichero de configuración.
+
+Para poder canalizar esto tenemos los diferentes tipos de clases:
+*  DbpDialogo: Esta es la clase que funcionara como un api, con la que vamos a interactuar, desde fuera.
+*  DbpDialogoRef: Esta es la clase que va a mantener el estado, las operaciones y los componentes relacionados con la ventana modal. (Esta abstración nos permite centralizar en un solo objeto comun, los diferentes tipos de componentes y el estado que solo tenga que ver con la ventana modal). Tambien tendremos dos promesas, una de ellas se lanzara cuando se ha cargado la ventana modal, y la otra se lanzara cuando se ha cerrado la ventana modal. A estas dos promesas podemos siempre podemos lanzara operaciones. Este objeto siempre lo podremos injectar en el componente de dentro de la ventana modal y de esa manera sabremos si esta en una ventana modal o no.
+ 
