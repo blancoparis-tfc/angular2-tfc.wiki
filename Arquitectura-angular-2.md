@@ -5,3 +5,12 @@ Las aplicación de angular 2, son modulares, para lo cual utilizaremos el mecani
 
 > _**Defininción**_: Un modulo en general es un bloque coherente de código dedicado a un solo proposito .
 
+En angular tenemos diferentes tipos de modulos:
+* Componentes: Es un modulo donde definiremos los componentes siguiente la siguiente sintaxis <nombre>.component.ts.
+* Servicios: Es donde definiremos los servicios de nuestra aplicación.
+* Biblioteca: Es un modulo que agrupa varias modulos privados, en los que nos hace de fachada. Ejemplo angular/core. Asi es como esta agrupado todo el framework de angular2.
+* Variables: Es donde guardaremos las variables o constantes. Lo usuaremos para parametrizar nuestra aplicación o crear constantes, enumerados ...
+* Funciones: Es donde guardaremos las funciones de utilizades que necesitemos sobre nuestro desarrollo.
+
+Ahora que ya hemos visto que es un modulo y algunos de los diferentes tipos de modulos que vamos a tener en una aplicación de java script, vamos a ver como organizar una aplicación estandar en angular 2.
+
