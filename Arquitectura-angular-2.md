@@ -15,4 +15,53 @@ En angular tenemos diferentes tipos de modulos:
 Ahora que ya hemos visto que es un modulo y algunos de los diferentes tipos de modulos que vamos a tener en una aplicación de java script, vamos a ver como organizar una aplicación estandar en angular 2.
 
 1. _**boot.ts**_:Este es el modulo que va inicializar la aplicación, configurar el sistema de enrutamiento y injectar todos los modulos que nos interesen que vea la aplicación.
+```javascript
+import 'rxjs/operator/map';
+import 'rxjs/operator/mergeMap';
+import 'rxjs/observable/interval';
+
+import {bootstrap} from 'angular2/platform/browser';
+import {ROUTER_PROVIDERS, LocationStrategy, HashLocationStrategy} from 'angular2/router';
+import {provide} from 'angular2/core';
+import {HTTP_PROVIDERS} from 'angular2/http';
+import {AppComponent} from './app.component';
+import {MenuService} from './services/menu/menu.service';
+import {AsientoService} from './services/contabilidad/asiento/asiento.service';
+import {DbpDialogo} from './core/modal/dialogo';
+
+bootstrap(AppComponent,[
+    ROUTER_PROVIDERS // Provedor de enrutamiento
+    ,HTTP_PROVIDERS // Provedor del recurso http
+    ,MenuService,AsientoService
+    ,DbpDialogo
+    ,provide(LocationStrategy, {useClass: HashLocationStrategy})
+  ]);
+```
+> Es el boot que hemos utilizado para nuestra aplicación, aqui le indicamos como tiene que funcionar el enrutador, y le injectamos los difernetes servicios que vamos a utilizar.
 2. _**app.component.ts**_:Es el componente base de toda la aplicación, el primero que se carga y desde el que vamos a definir el esqueleto de la aplicación.
+```javascript
+import {Component} from 'angular2/core';
+import {ROUTER_PROVIDERS,RouterOutlet,RouteConfig} from 'angular2/router';
+import {Inicio} from './components/inicio/inicio.component';
+import {About} from './components/about/about.component';
+import {Contacto} from './components/contacto/contacto.component';
+import {CabeceraComponent} from './components/comun/cabecera.component';
+import {PieComponent} from './components/comun/pie.component';
+import {AsientoComponent} from './components/contabilidad/asientos/asiento.component';
+import {ModalComponent} from './components/ejemplos/modal/modal.component';
+
+@RouteConfig([
+  {path: '/Inicio',   component: Inicio,    as: 'Inicio'},
+  {path: '/About',    component: About,     as: 'About'},
+  {path: '/Contacto', component: Contacto,  as: 'Contacto'},
+  {path: '/Asiento',  component:AsientoComponent, as:'Asiento'},
+  {path: '/ModalEjemplo', component: ModalComponent, as:'ModalEjemplo'}
+])
+@Component({
+    selector: 'my-app',
+    templateUrl: '/src/app/app.component.html',
+    directives:[CabeceraComponent,RouterOutlet,PieComponent]
+})
+export class AppComponent {}
+```
+> Es es el esqueleto de nuestra aplicación, como podemos ver por un lado tenemos la configuración del enrutador, y por otro el esqueleto de la aplicación con la cabecera, contenedor y pie.
