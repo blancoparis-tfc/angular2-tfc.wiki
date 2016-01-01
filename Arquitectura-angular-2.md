@@ -66,3 +66,20 @@ export class AppComponent {}
 > Es es el esqueleto de nuestra aplicación, como podemos ver por un lado tenemos la configuración del enrutador, y por otro el esqueleto de la aplicación con la cabecera, contenedor y pie.
 
 > Hemos explicado primero que son y como funcionan los modulos en javascript, por que aunque no es algo que nos proporciona el framework de angular 2, es una nueva carateristica de javascript 6, que vamos a utilizar tanto para poder organizar el proyecto, como crear las diferentes partes.
+
+## Componente
+
+Un componente es una clase que controla un trozo de la pantalla a la que llamaremos vista. En angular todas las partes de la pantalla estan controladas por componentes.
+
+En angular, se crean, actualizar y destruyen componentes. Los cuales tienen un ciclo de vida en el que el programador puede actuar si es necesario.
+
+A continuación vamos a ver un ejemplo de componente.
+```javascript
+@Component({
+    selector: 'my-app',
+    templateUrl: 'Hola caracola',
+   
+})
+export class AppComponent {}
+```
+> Este componente de ejemplo es muy simple, solo escrime en la region de pantalla que controla '**_Hola caracola_**'
