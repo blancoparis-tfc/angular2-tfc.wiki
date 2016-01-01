@@ -83,3 +83,13 @@ A continuación vamos a ver un ejemplo de componente.
 export class AppComponent {}
 ```
 > Este componente de ejemplo es muy simple, solo escrime en la region de pantalla que controla '**_Hola caracola_**'
+
+## Plantilla
+
+La plantilla, digamos que representa la región de pantalla que representa a un controlador. Haciendo un simil al mundo de java, se parece a un JSP (salvando las distancias). 
+
+Las plantillas en angular tiene una sintaxis, con la que tendremos condicionales,  bucles, bindeos y el controlador angular es capaz de pintar la region de pantalla correspondiente. Ojo en la plantilla indicaremos los bindeos que pueden ser uniderecionales o bidirecionales, de cada componente.
+
+
+
+ 
