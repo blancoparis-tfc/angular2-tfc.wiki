@@ -49,7 +49,6 @@ import {CabeceraComponent} from './components/comun/cabecera.component';
 import {PieComponent} from './components/comun/pie.component';
 import {AsientoComponent} from './components/contabilidad/asientos/asiento.component';
 import {ModalComponent} from './components/ejemplos/modal/modal.component';
-
 @RouteConfig([
   {path: '/Inicio',   component: Inicio,    as: 'Inicio'},
   {path: '/About',    component: About,     as: 'About'},
