@@ -14,3 +14,5 @@ En angular tenemos diferentes tipos de modulos:
 
 Ahora que ya hemos visto que es un modulo y algunos de los diferentes tipos de modulos que vamos a tener en una aplicación de java script, vamos a ver como organizar una aplicación estandar en angular 2.
 
+1. _**boot.ts**_:Este es el modulo que va inicializar la aplicación, configurar el sistema de enrutamiento y injectar todos los modulos que nos interesen que vea la aplicación.
+2. _**app.component.ts**_:Es el componente base de toda la aplicación, el primero que se carga y desde el que vamos a definir el esqueleto de la aplicación.
