@@ -90,6 +90,8 @@ La plantilla, digamos que representa la región de pantalla que representa a un 
 
 Las plantillas en angular tiene una sintaxis, con la que tendremos condicionales,  bucles, bindeos y el controlador angular es capaz de pintar la region de pantalla correspondiente. Ojo en la plantilla indicaremos los bindeos que pueden ser uniderecionales o bidirecionales, de cada componente.
 
+Por ejemplo podemos bindear una propiedad en la plantilla a un atributo de la clase que representa el controlador, si el controlador cambia el valor  se cambiara en la plantilla. O otro caso distinto puede ser bindear un evento como el de click en la plantilla y asociarlo a una operación de la clase, cuando se ejecute el evento se ejetura la operación.
+
 
 
  
