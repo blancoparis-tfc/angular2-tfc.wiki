@@ -92,6 +92,29 @@ Las plantillas en angular tiene una sintaxis, con la que tendremos condicionales
 
 Por ejemplo podemos bindear una propiedad en la plantilla a un atributo de la clase que representa el controlador, si el controlador cambia el valor  se cambiara en la plantilla. O otro caso distinto puede ser bindear un evento como el de click en la plantilla y asociarlo a una operación de la clase, cuando se ejecute el evento se ejetura la operación.
 
+## Metadatos
+
+Los metadatos, son los que le dicen a angular como procesar una clase.
+
+Como ejemplo vamos a ver como se define un componente. 
+```javascript
+    @Component({
+      selector:    'tfc-selector',
+      templateUrl: 'app/tfc.component.html',
+      directives:  [TfcDbpComponent],
+      providers:   [TfcService]
+    })
+    export class HeroesComponent { ... }
+```
+* **selector**:Es un selecto css, donde pondremos el componente.
+* **tempalteUrl**Es la dirección de la plantilla, del controlador.
+* **directives**:Es un array con los componentes y diferentes directivas que requiere la plantilla.
+* **providers**: Es un array con los proveedores de inyeción de dependencias.
+
+> La plantilla, los metadatos y el componente describen la vista.
+
+
+
 
 
  
