@@ -175,5 +175,14 @@ Aparte de los componentes, tenemos dos tipos de directivas:
 > 1. *ngFor: Pintar tantos div como elementos tengamos.
 > 2. *ngIf: Si existe el elemento seleccionado se pinta el tfc-detalles.
 
+## Servicios:
 
+Un servicio es una clase que debe hacer algo especifico y hacerlo bien.
+
+Las aplicaciones de angular 2, seran grandes consumidoras de servicios y digamos que depende del desarrollador los diferentes tipos de servicios que vamos a tener, a continuación vamos a ver algunos:
+* Puede ser de tipo BackEnd: En este caso sera una fachada que que enganchara, con el servidor por ejemplo, tendremos un servicio por cada entidad. (Pueden ir emparejados con los del servidor y llamarse igual si puede ser para facilitar el mantenimiento).
+* Puede ser utilidades: Como por ejemplo podemos crear una utilidades para centralizar los logs, que ahora por ejemplo usamos la consola, pero si mañana aparece un framework estilo logback(en java), solo tenemos que cambiar el código de la utilidad.
+* Pueden ser configuraciones: Cualquier tipo de configuración, el idioma, el formato de fecha, (lo que necesitemos ...)
+
+* Cualquier cosa que necesitemos. 
  
