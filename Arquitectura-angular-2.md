@@ -152,6 +152,28 @@ Una vez que sabemos, que vamos a enlazar, vamos a ver las direciones, ya que ang
 > En la documentación de angular lo resumen muy bien esto en el siguiente figura.
 ![Binding](https://angular.io/resources/images/devguide/architecture/databinding.png)
 
+## Directivas:
+
+Las directivas de angular 2 son  dinamicas. Las directivas son las encargadas de dar las indicaciones en la plantilla, para transformar el arbol dom.
+
+> Los componentes, tambien son una directiva, pero debido a su importancia en el framework, se le decidio dar mas peso.
+
+Aparte de los componentes, tenemos dos tipos de directivas:
+* _**Atributo**_: Se llama asi por que aparecen dentro de una etiqueta como si fuera un atributo. Se pueden usar para alterar la apariencia, el comportamiento, enlazar datos.
+
+```javascript
+ <input [(ngModel)]="modelo.nombre">
+```
+
+> En este ejemplo enlazamos un datos.
+
+* **estructurales**: Alteran el diseño añadiendo, quitando o sustiyend elemento en el dom. 
+```javascript
+<div *ngFor="elemento of elementos></div>
+<tfc-detalles *ngIf="elementoSelecionado"></tfc-detalles>
+```
+> 1. *ngFor: Pintar tantos div como elementos tengamos.
+> 2. *ngIf: Si existe el elemento seleccionado se pinta el tfc-detalles.
 
 
  
