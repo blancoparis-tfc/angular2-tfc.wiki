@@ -169,7 +169,7 @@ Aparte de los componentes, tenemos dos tipos de directivas:
 
 * **estructurales**: Alteran el diseño añadiendo, quitando o sustiyend elemento en el dom. 
 ```javascript
-<div *ngFor="elemento of elementos></div>
+<div *ngFor="elemento of elementos"></div>
 <tfc-detalles *ngIf="elementoSelecionado"></tfc-detalles>
 ```
 > 1. *ngFor: Pintar tantos div como elementos tengamos.
