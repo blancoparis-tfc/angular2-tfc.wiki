@@ -113,8 +113,30 @@ Como ejemplo vamos a ver como se define un componente.
 
 > La plantilla, los metadatos y el componente describen la vista.
 
+## Enlaces (Binding)
 
+Angular 2, nos proporciona, el mecanismo para actualizar los datos de manera automatica y enlazar los eventos a acciones del controlador... 
 
+> De esta manera por un lado nos quitamos de realizar esta tediosa tarea manualmente (Nos ahorramos tiempo de desarrollo, como facilita el mantenimiento) y lo que es mas importante evitamos errores.
+
+En angular los bindeos afectaran a:
+* _**Datos**_:Que es el modelo que vamos a a presentar en la plantilla y cuando se cambia un dato que cambie en la pantalla.
+* _**Eventos**_: Son las acciones que se lanzan desde la pantalla, que propagamos al controlador.
+
+Una vez que sabemos, que vamos a enlazar, vamos a ver las direciones, ya que angular 2 ahora en la forma de declararlo nos indica que direccion va a ser el enlace:
+* **[**_<---_**]**: Esto indica que la accion empieza en el componente a la plantilla (pantalla). Ejemplo vamos aactualizar un dato.
+```javascript
+[elemento]="elementoSeleccionado"  // Llama a la función de elemento seleccionado y carga en el elemento.
+```
+
+```javascript
+{{elemento.nombre}} // Pinta el atributo nombre del modelo elemento.
+```
+> Este ultimo ejemplo, hace uso de la interpolación (se parece al EL de jsp), para realizar el bindeo y es el unico caso en el que no queda representando en la sintaxis la dirección.
+* **(**_--->_**)**: Esto indica que la acción empieza en el pantalla y llega al controlador.
+```html
+ <div (click)="selecionarDato(dato)"></div>
+```
 
 
  
