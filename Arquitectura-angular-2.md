@@ -133,10 +133,21 @@ Una vez que sabemos, que vamos a enlazar, vamos a ver las direciones, ya que ang
 {{elemento.nombre}} // Pinta el atributo nombre del modelo elemento.
 ```
 > Este ultimo ejemplo, hace uso de la interpolación (se parece al EL de jsp), para realizar el bindeo y es el unico caso en el que no queda representando en la sintaxis la dirección.
+
 * **(**_--->_**)**: Esto indica que la acción empieza en el pantalla y llega al controlador.
 ```html
  <div (click)="selecionarDato(dato)"></div>
 ```
+
+> Al realizar un click sobre la reguion que representa el div, se llamara al método de selecionarDato(dato). En este caso la accion la proboca un evento de pantalla.
+
+* **[(**_<---->_**)]**:Esto indica que la acción empieza en la pantalla y llega al controlador y viceversa.
+
+
+
+> En la documentación de angular lo resumen muy bien esto en el siguiente figura.
+![Binding](https://angular.io/resources/images/devguide/architecture/databinding.png)
+
 
 
  
