@@ -185,4 +185,20 @@ Las aplicaciones de angular 2, seran grandes consumidoras de servicios y digamos
 * Pueden ser configuraciones: Cualquier tipo de configuración, el idioma, el formato de fecha, (lo que necesitemos ...)
 
 * Cualquier cosa que necesitemos. 
- 
+ ## Inyeción de dependencias:
+
+Es una manera de proporcionar nuevas instancias de una clase con las dependencias totalmente formadas que requiere.
+
+> La mayoria de las dependencias seran servicios.
+
+En angular 2, la inyección de dependencias va a utilizar dos mecanismos, con diferentes responsabilidades:
+* _**Inyector **_(injector):Es el encargado de crear la instancia, si no existe (utilizara al proveedor que tenga registrado), y manteneral en el contexto. Si existe una instanacia la devuelve.
+
+* _**Provedor **_(provider): Es el que sabe como crear la instancia del la clase que vamos a inyectar.
+
+Es muy importante saber donde definamos la inyeción de dependencias, por ejemplo:
+1. Si lo hacemos en el bootstraap, sera la misma instancia para toda la aplicación.
+2. Si lo hacemos en un componente, cada vez que se cree ese componente se crear una nueva instancia.
+
+> Esto que parece tribial es importante, ya que nos indicara en que contexto la clase se comportara como un singleton etc...
+
