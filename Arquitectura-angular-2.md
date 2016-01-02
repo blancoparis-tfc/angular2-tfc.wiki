@@ -143,7 +143,11 @@ Una vez que sabemos, que vamos a enlazar, vamos a ver las direciones, ya que ang
 
 * **[(**_<---->_**)]**:Esto indica que la acción empieza en la pantalla y llega al controlador y viceversa.
 
+```html
+   <input [(ngModel)]="modelo.nombre"/>
+```
 
+> En este ejemplo lo que hacemos es enlazar la propiedad modelo.nombre, esto quiero decir que si el controlador cambia la propiedad se cambia en la pantalla y si el cambio se realizar en la pantalla, re repercute en el modelo que tenemos en el controlador.
 
 > En la documentación de angular lo resumen muy bien esto en el siguiente figura.
 ![Binding](https://angular.io/resources/images/devguide/architecture/databinding.png)
