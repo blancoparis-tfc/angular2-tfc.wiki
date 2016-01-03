@@ -202,3 +202,29 @@ Es muy importante saber donde definamos la inyeción de dependencias, por ejempl
 
 > Esto que parece tribial es importante, ya que nos indicara en que contexto la clase se comportara como un singleton etc...
 
+## Herramientas de angular 2.
+
+Ahora vamos a ver otros tipos de herramientas que nos proporciona angular y una breve descripción.
+
+### Animaciones
+Angular 2 nos proporciona una biblioteta de animicaciones, que nos abstraera de la css.
+
+### Bootstrap
+
+Se encarga de arrancar angular y establecer las configuraciones.
+
+### Deteción de cambios
+
+Angular 2 nos proporcionara ciertos mecanismos, para controlar la deteción de cambios, pararlos... Lo cual nos permitira por ejemplo si necesitamos mejorar los tiempos por que tenemos muchos tiempos decidir cuando se hace la detección de los cambios.
+
+### Enrutador (Router)
+
+Es una herramienta que nos permite navegar en una aplicación multipantalla.
+
+### Eventos
+
+Al igual que en el DOM se utilizan los eventos, el mecanismo de comunicarse entre diferentes servicios y componentes usaremos los objetos observables de RxJs
+
+### Formularios
+
+Angular 2 nos ofrece ciertas herramientas para trabajar con los formularios, para trabajar con diferentes escenarios de entrada de datos, validaciones etc...
