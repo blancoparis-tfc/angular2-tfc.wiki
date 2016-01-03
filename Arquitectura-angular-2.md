@@ -228,3 +228,15 @@ Al igual que en el DOM se utilizan los eventos, el mecanismo de comunicarse entr
 ### Formularios
 
 Angular 2 nos ofrece ciertas herramientas para trabajar con los formularios, para trabajar con diferentes escenarios de entrada de datos, validaciones etc...
+
+### Http
+
+Es la herramienta que utilizaremos en angular 2 para comunicarnos con el servidor, nos permite obtener, modificar, guardar o eliminar los datos.
+
+### Enganches al ciclo de vida
+
+Los componentes de angular tienen un ciclo de vida, al cual el programador se puede enganchar si lo necesitamos.
+
+### Tuberias (pipes):
+
+Son servicios para transformar los valores de la pantalla.
