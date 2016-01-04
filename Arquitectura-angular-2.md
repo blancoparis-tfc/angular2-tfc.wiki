@@ -1,5 +1,17 @@
 # Arquitectura de angular 2.
-pendiente de hacer
+
+En la siguiente figura podemos observar de forma genérica como vamos a pintar una pantalla:
+
+![Arquitectura de angular 2](https://raw.githubusercontent.com/blancoparis-tfc/angular2-tfc/master/blob/img/Arquitectura.jpg)
+
+Como podemos ver en el diagrama anterior, en angular 2 para pintar cada una de pantallas nos apoyaremos en los siguientes componentes generales:
+
+* Componente: Es la clase  que controla un trozo de la pantalla. Digamos que es la que engancha todo desde la plantilla donde vamos a indicar cómo maquetar la pantalla hasta los diferentes servicios que vamo a utilizar.
+* Plantilla: Es la que representa la región que vamos a pintar en pantalla.
+* Servicios: Es el servicios que acceder al servidor para recuperar,  los datos, guardarlos y enviarlos.
+
+A continuación vamos a detallar, los diferentes de tipos de componentes que nos ofrece angular 2:
+
 ## Modulo
 Las aplicación de angular 2, son modulares, para lo cual utilizaremos el mecanismo que se ha creado en el estandar [ES2015](https://babeljs.io/docs/learn-es2015/), para módulos de la nueva especificación de javascript. 
 
