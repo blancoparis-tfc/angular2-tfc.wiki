@@ -225,6 +225,33 @@ Angular 2 nos proporciona una biblioteta de animicaciones, que nos abstraera de 
 
 Se encarga de arrancar angular y establecer las configuraciones.
 
+Se encarga de arrancar angular y establecer las configuraciones. 
+
+En angular 2 el index.html no se procesa para evitar choques con el servidor y por razones de seguridad, esto nos permitirá usar en el servidor en el index {{}}
+
+1. El bootstrap lo tenemos que invocar con el componente de aplicación y se realizarán las siguientes acciones.
+Buscar en el árbol DOM, el selector del componente de aplicación, que es la region de pantalla que va a controlar angular 2. 
+2. Se crear un nuevo injector (desde el de la plataforma). Opcionalmente puede anular el comportamiento por defecto de  la configuración, ivocan en el bootstrap el componentInjectableBindings .
+3. Se crea una zona de angular y la conecta a la instancia de detección de cambios de angular.
+4. Crear un DOM emulado en la sombra, en la raiz del elemento relacionado y se carga la plantilla.
+5. Se crea una instancia del componente especificado.
+6. Por último asociado la detección de cambios a los proveedores de datos.  
+
+La zona en angular 2, es la región de pantalla donde se verán afectados los cambios entre la pantalla y el modelo. (para más información revisar en el api ngZone).
+
+En este apartado vamos a inyectar los servicios comunes y las posibles configuraciones.
+```javascript
+@Component({selector: 'my-app', template: 'Hello {{ name }}!'})
+class MyApp {
+ name: string = 'World';
+}
+
+function main() {
+ return bootstrap(MyApp);
+}
+
+```
+
 ### Deteción de cambios
 
 Angular 2 nos proporcionara ciertos mecanismos, para controlar la deteción de cambios, pararlos... Lo cual nos permitira por ejemplo si necesitamos mejorar los tiempos por que tenemos muchos tiempos decidir cuando se hace la detección de los cambios.
