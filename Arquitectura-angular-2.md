@@ -274,6 +274,42 @@ Angular 2 nos proporcionara ciertos mecanismos, para controlar la deteción de c
 
 Es una herramienta que nos permite navegar en una aplicación multipantalla.
 
+Es una herramienta que nos permite navegar en una aplicación multipantalla.
+
+Una URL en la barra del navegador y entramos en una pantalla, este es el modelo que sigue el router de angular.
+
+Para trabajar con el router de angular tenemos que tener en cuenta 3 cosas:
+* El mapeo de la ruta a un componente @RouterConfig.
+* El mecanismos para indicarle la ruta [routerLink]. O cambiando la url en el navegador.
+* Indicarle donde vamos a pintar el componente, <router-outlet>
+  
+**@RouterConfig**
+
+Usaremos este decorador, para mapear una ruta a un componente, se apoya en la clase RouteDefinition. Por cada mapeo vamos a configurar las siguientes propiedades:
+* _**path**_: Es la ruta a la que vamos a asociarlo.
+* _**name**_: Es el nombre de la ruta, la cual tiene que estar escrita en PascalCase
+* _**component**_: Es el componente que vamos a utilizar
+
+```javascript
+@RouterConfig([
+ {path:’/asiento’, name:’Asiento’, component:AsientoComponent},
+ {path:’/inicio’, name:’Inicio’, component:InicioComponent}
+])
+```
+**routerLink**
+
+Es la directiva de atributo (que vamos a vincular a una etiqueta a), que vamos a utilizar, para indicarle que mapeo tiene que seguir, se guiará por el atributo name. 
+```html
+<a [routerLink]=”[‘Asiento’]”> asiento </a>
+```
+
+**router-outlet**
+
+Es simplemente la etiqueta donde vamos a cargar el componente 
+```javascript
+<router-outlet></router-outlet>
+```
+
 ### Eventos
 
 Al igual que en el DOM se utilizan los eventos, el mecanismo de comunicarse entre diferentes servicios y componentes usaremos los objetos observables de RxJs
