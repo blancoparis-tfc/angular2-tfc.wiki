@@ -263,6 +263,9 @@ function main() {
  return bootstrap(MyApp,provide(LocationStrategy, {useClass: HashLocationStrategy}));
 }
 ```
+
+> El orden de poner el router_providres y con la estrategia importa ya que el router providers establecer una por defecto y el segundo la remplaza la estrategia por defecto.
+
 ### Deteción de cambios
 
 Angular 2 nos proporcionara ciertos mecanismos, para controlar la deteción de cambios, pararlos... Lo cual nos permitira por ejemplo si necesitamos mejorar los tiempos por que tenemos muchos tiempos decidir cuando se hace la detección de los cambios.
